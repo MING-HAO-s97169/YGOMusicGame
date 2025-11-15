@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Title.unity
+    guid: 100df7a33bf6fcb4bbbb84386e24f853
+  - enabled: 1
+    path: Assets/Scenes/Mainmenu.unity
+    guid: 35db18486e56da34c8d42bd27bf78625
+  - enabled: 1
+    path: Assets/Scenes/ChooseMusic.unity
+    guid: f7f3cb6a7618ec642a8a368980c645f3
+  - enabled: 1
+    path: Assets/Scenes/Game.unity
+    guid: 467778be6e980894e8af8aab1cf5c40b
+  m_configObjects: {}
